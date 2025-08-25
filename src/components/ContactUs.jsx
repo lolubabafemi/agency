@@ -9,7 +9,7 @@ const ContactUs = () => {
     event.preventDefault();
     const formData = new FormData(event.target);
 
-    formData.append("access_key", "41415f96-543e-46d9-a236-950a1076da95");
+    formData.append("access_key", import.meta.env.VITE_ACCESS_KEY);
 
     try {
       const response = await fetch("https://api.web3forms.com/submit", {
